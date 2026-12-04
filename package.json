@@ -1,6 +1,6 @@
 {
   "name": "pi",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "description": "Going deeper inside of the PI number.",
   "main": "lib/index.js",
   "bin": {
